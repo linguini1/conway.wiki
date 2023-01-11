@@ -1,5 +1,5 @@
 # Description
-The configuration settings are provided through a [`config.json` file](https://github.com/linguini1/conway/blob/main/config.json). The values currently must be changed by directly editing this file.
+The configuration settings are provided through a [`config.json`](https://github.com/linguini1/conway/blob/main/config.json) file. The values currently must be changed by directly editing this file.
 
 # Parameters
 - `epochs` (int): The number of generations or epochs that a simulation will run for.
