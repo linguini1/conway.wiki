@@ -1,6 +1,11 @@
 # Description
 A Pythonic recreation of [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). There are classic and modified implementations of cell types, as well as a library of preset seeds to start the simulations. Simulations can be exported as GIF, PNG or JPG visualizations.
 
+# Installation requirements
+- Python 3.11+
+- Pillow
+- Progress
+
 # Example Visualizations
 
 Here are some example visualizations produced with the software using the default colour palette. All of the cell showcase examples use the [ChaosSeed](), a random seed following a Gaussian distribution.
