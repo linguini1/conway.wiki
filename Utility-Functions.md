@@ -28,7 +28,7 @@ Returns the approximate center of the map from its dimensions as x, y coordinate
 
 **Returns:** The map's approximate center as `Coordinates`
 
-# percentge_of_map
+# percentage_of_map
 Returns the number of cells required to cover the passed percentage of the map dimensions.
 
 **Parameters**
